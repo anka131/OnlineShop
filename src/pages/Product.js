@@ -77,10 +77,10 @@ const Product = () => {
             <hr />
             <p>Share:</p>
             <div className="social-icons">
-              <a href=""><i className="fab fa-facebook-square"></i></a>
-              <a href=""><i className="fab fa-instagram"></i></a>
-              <a href=""><i className="fab fa-twitter"></i></a>
-              <a href=""><i className="fab fa-pinterest"></i></a>
+              <a href="/"><i className="fab fa-facebook-square"></i></a>
+              <a href="/"><i className="fab fa-instagram"></i></a>
+              <a href="/"><i className="fab fa-twitter"></i></a>
+              <a href="/"><i className="fab fa-pinterest"></i></a>
             </div>
           </div>
         </div>
